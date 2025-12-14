@@ -8,7 +8,13 @@
 </head>
 <body>
 
-		Mi primer JSP
+		Mi primer JSP, curso de Java Web 
+		
+		<%
+			for (int i=0 ; i<10; i++) {
+				out.println("<BR> Mensaje");
+			}
+		%>
 
 </body>
 </html>
